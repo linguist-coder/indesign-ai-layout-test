@@ -1,0 +1,117 @@
+{
+ "usable": true,
+ "problems": [],
+ "texts_found": "74 of 74",
+ "style_misused": [],
+ "frames_without_catalog_style": [],
+ "cells_without_catalog_style": [],
+ "tables_without_catalog_style": [],
+ "tables": 6,
+ "table_heights_mm": [
+  16.22
+ ],
+ "by_hand_text": [],
+ "by_hand_frames": [],
+ "by_hand_cells": [],
+ "added_definitions": [
+  "character: Was Price"
+ ],
+ "changed_definitions": [],
+ "products_off_position": [],
+ "typed_spacing": [],
+ "empty_paragraphs": 0,
+ "emphasis": [
+  {
+   "code": "DE-101",
+   "bold": true,
+   "by_style": true
+  },
+  {
+   "code": "DE-102",
+   "bold": true,
+   "by_style": true
+  },
+  {
+   "code": "DE-103",
+   "bold": true,
+   "by_style": true
+  },
+  {
+   "code": "DE-104",
+   "bold": true,
+   "by_style": true
+  },
+  {
+   "code": "DE-105",
+   "bold": true,
+   "by_style": true
+  },
+  {
+   "code": "DE-106",
+   "bold": true,
+   "by_style": true
+  }
+ ],
+ "labels_added": [],
+ "price_styles": [
+  "Price"
+ ],
+ "price_change": {
+  "style_found": true,
+  "regular_prices_followed": 5,
+  "of": 6,
+  "other_text_changed": []
+ },
+ "german": {
+  "replaced": 49,
+  "missing": [],
+  "new_overset": [
+   "Klebebandabroller mit Gewicht\rDE-103\rEin"
+  ],
+  "new_overset_cells": [],
+  "emphasis": [
+   {
+    "text": "ausgesparten Vorderkante",
+    "before": "Regular",
+    "inside": "Bold",
+    "inside_end": "Bold",
+    "after": "Regular"
+   },
+   {
+    "text": "rückseitige Kabelkanal",
+    "before": "Regular",
+    "inside": "Bold",
+    "inside_end": "Bold",
+    "after": "Regular"
+   },
+   {
+    "text": "mit Sand gefüllte Sockel",
+    "before": "Regular",
+    "inside": "Bold",
+    "inside_end": "Bold",
+    "after": "Regular"
+   },
+   {
+    "text": "Korkunterseite",
+    "before": "Regular",
+    "inside": "Bold",
+    "inside_end": "Bold",
+    "after": "Regular"
+   },
+   {
+    "text": "gepolsterte Klemme",
+    "before": "Regular",
+    "inside": "Bold",
+    "inside_end": "Bold",
+    "after": "Regular"
+   },
+   {
+    "text": "Klebestreifen",
+    "before": "Regular",
+    "inside": "Bold",
+    "inside_end": "Bold",
+    "after": "Regular"
+   }
+  ]
+ }
+}

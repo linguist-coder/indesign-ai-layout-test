@@ -1,0 +1,156 @@
+{
+ "title": "Paper Goods",
+ "products": [
+  {
+   "code": "PG-301",
+   "name": "Grid Notepad",
+   "description": "A tear-off pad with a light 5 mm grid. The **stiff back board** lets you write without a desk.",
+   "price": "$6.00",
+   "specs": [
+    [
+     "Size",
+     "A5"
+    ],
+    [
+     "Sheets",
+     "80"
+    ],
+    [
+     "Paper",
+     "80 g/m2"
+    ],
+    [
+     "Pack",
+     "1 pad"
+    ]
+   ],
+   "image": "PG-301.png"
+  },
+  {
+   "code": "PG-302",
+   "name": "Extra Wide Landscape Project Planner with Monthly, Weekly and Daily Pages",
+   "description": "A planner for work that runs over several months. The **fold-out year view** sits inside the front cover.",
+   "price": "$24.00",
+   "specs": [
+    [
+     "Size",
+     "297 x 210 mm"
+    ],
+    [
+     "Pages",
+     "192"
+    ],
+    [
+     "Binding",
+     "Sewn"
+    ],
+    [
+     "Pack",
+     "1 planner"
+    ]
+   ],
+   "image": "PG-302.png"
+  },
+  {
+   "code": "PG-303",
+   "name": "Index Card Box",
+   "description": "A box of ruled cards for notes, recipes or study. Each card has a blank header line and eight ruled lines, and the back is plain. The **tabbed dividers** are cut from the same board as the box, so they wear at the same rate. The lid lifts off and fits under the base while you work. The box holds all the cards that come with it and about 40 more. Refill cards are sold in the same shade of white. The corners are rounded so that the cards do not catch when you flip through them. The base has a thin cork sheet that keeps the box from sliding.",
+   "price": "$15.00",
+   "specs": [
+    [
+     "Card size",
+     "127 x 76 mm"
+    ],
+    [
+     "Cards",
+     "200"
+    ],
+    [
+     "Dividers",
+     "6"
+    ],
+    [
+     "Pack",
+     "1 box"
+    ]
+   ],
+   "image": "PG-303.png"
+  },
+  {
+   "code": "PG-304",
+   "name": "Kraft Envelope Set",
+   "description": "Plain envelopes with a peel-and-seal flap. The **recycled kraft paper** takes pencil, ink and stamps.",
+   "price": "$9.00",
+   "specs": [
+    [
+     "Size",
+     "C5"
+    ],
+    [
+     "Paper",
+     "120 g/m2"
+    ],
+    [
+     "Closure",
+     "Peel and seal"
+    ],
+    [
+     "Pack",
+     "25 envelopes"
+    ]
+   ],
+   "image": null
+  },
+  {
+   "code": "PG-305",
+   "name": "Desk Blotter Pad",
+   "description": "A large pad that protects the desk and gives you space for notes. The **glued bottom edge** keeps the sheets flat.",
+   "price": "$18.00",
+   "specs": [
+    [
+     "Size",
+     "A2"
+    ],
+    [
+     "Sheets",
+     "30"
+    ],
+    [
+     "Paper",
+     "90 g/m2"
+    ],
+    [
+     "Pack",
+     "1 pad"
+    ]
+   ],
+   "sale_price": "$13.50",
+   "image": "PG-305.png"
+  },
+  {
+   "code": "PG-306",
+   "name": "Sticky Page Flags",
+   "description": "Narrow flags for marking pages. The **clear lower half** lets you read the text underneath.",
+   "price": "$5.00",
+   "specs": [
+    [
+     "Size",
+     "12 x 44 mm"
+    ],
+    [
+     "Colors",
+     "5"
+    ],
+    [
+     "Flags",
+     "125"
+    ],
+    [
+     "Pack",
+     "1 dispenser"
+    ]
+   ],
+   "image": "PG-306.png"
+  }
+ ]
+}

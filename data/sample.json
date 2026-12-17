@@ -1,0 +1,155 @@
+{
+ "title": "Writing Tools",
+ "products": [
+  {
+   "code": "WT-201",
+   "name": "Hexa Drafting Pencil",
+   "description": "A six-sided pencil that stays put on a sloped desk. The **0.5 mm lead sleeve** retracts fully, so it is safe in a shirt pocket.",
+   "price": "$12.00",
+   "specs": [
+    [
+     "Length",
+     "142 mm"
+    ],
+    [
+     "Lead",
+     "0.5 mm, HB"
+    ],
+    [
+     "Body",
+     "Aluminum"
+    ],
+    [
+     "Pack",
+     "1 pencil, 12 leads"
+    ]
+   ],
+   "image": "WT-201.png"
+  },
+  {
+   "code": "WT-202",
+   "name": "Broad Nib Pen",
+   "description": "A pen for headings and labels. The **stub nib** gives wide downstrokes and thin cross strokes without extra pressure.",
+   "price": "$28.00",
+   "specs": [
+    [
+     "Nib",
+     "1.1 mm stub"
+    ],
+    [
+     "Ink",
+     "Standard cartridge"
+    ],
+    [
+     "Body",
+     "Resin"
+    ],
+    [
+     "Pack",
+     "1 pen, 2 cartridges"
+    ]
+   ],
+   "image": "WT-202.png"
+  },
+  {
+   "code": "WT-203",
+   "name": "Twin Tip Marker",
+   "description": "A fine tip at one end and a chisel tip at the other. The **water-based ink** does not bleed through office paper.",
+   "price": "$4.50",
+   "specs": [
+    [
+     "Tips",
+     "0.4 mm and 4 mm"
+    ],
+    [
+     "Ink",
+     "Water-based"
+    ],
+    [
+     "Colors",
+     "Black, red, blue"
+    ],
+    [
+     "Pack",
+     "3 markers"
+    ]
+   ],
+   "image": "WT-203.png"
+  },
+  {
+   "code": "WT-204",
+   "name": "Pocket Sharpener",
+   "description": "A two-hole sharpener with a closed shell. The **shavings drawer** slides out and empties in one move.",
+   "price": "$7.00",
+   "specs": [
+    [
+     "Holes",
+     "8 mm and 11 mm"
+    ],
+    [
+     "Blade",
+     "Carbon steel"
+    ],
+    [
+     "Body",
+     "Magnesium"
+    ],
+    [
+     "Pack",
+     "1 sharpener"
+    ]
+   ],
+   "image": "WT-204.png"
+  },
+  {
+   "code": "WT-205",
+   "name": "Soft Block Eraser",
+   "description": "A large eraser for pencil and charcoal. It leaves **long, rolled crumbs** that are easy to pick up.",
+   "price": "$3.00",
+   "specs": [
+    [
+     "Size",
+     "60 x 24 x 12 mm"
+    ],
+    [
+     "Material",
+     "PVC-free vinyl"
+    ],
+    [
+     "Color",
+     "White"
+    ],
+    [
+     "Pack",
+     "2 erasers"
+    ]
+   ],
+   "image": "WT-205.png"
+  },
+  {
+   "code": "WT-206",
+   "name": "Cork Pen Roll",
+   "description": "A roll with six narrow pockets and one wide pocket. The **elastic loop** closes it with one hand.",
+   "price": "$19.00",
+   "specs": [
+    [
+     "Open size",
+     "300 x 200 mm"
+    ],
+    [
+     "Pockets",
+     "7"
+    ],
+    [
+     "Outside",
+     "Cork fabric"
+    ],
+    [
+     "Pack",
+     "1 roll"
+    ]
+   ],
+   "image": "WT-206.png"
+  }
+ ]
+}

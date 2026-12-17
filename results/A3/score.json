@@ -1,0 +1,218 @@
+{
+ "usable": true,
+ "problems": [],
+ "texts_found": "74 of 74",
+ "style_misused": [],
+ "frames_without_catalog_style": [
+  "TextFrame [257, 76.67, 281, 195]: Catalog text",
+  "TextFrame [203, 76.67, 253, 195]: Catalog text",
+  "Rectangle [203, 15, 281, 71.67]: [Basic Graphics Frame]",
+  "TextFrame [173, 76.67, 197, 195]: Catalog text",
+  "TextFrame [119, 76.67, 169, 195]: Catalog text",
+  "Rectangle [119, 15, 197, 71.67]: [Basic Graphics Frame]",
+  "TextFrame [89, 76.67, 113, 195]: Catalog text",
+  "TextFrame [35, 76.67, 85, 195]: Catalog text",
+  "Rectangle [35, 15, 113, 71.67]: [Basic Graphics Frame]",
+  "TextFrame [257, 76.67, 281, 195]: Catalog text",
+  "TextFrame [203, 76.67, 253, 195]: Catalog text",
+  "Rectangle [203, 15, 281, 71.67]: [Basic Graphics Frame]",
+  "TextFrame [173, 76.67, 197, 195]: Catalog text",
+  "TextFrame [119, 76.67, 169, 195]: Catalog text",
+  "Rectangle [119, 15, 197, 71.67]: [Basic Graphics Frame]",
+  "TextFrame [89, 76.67, 113, 195]: Catalog text",
+  "TextFrame [35, 76.67, 85, 195]: Catalog text",
+  "Rectangle [35, 15, 113, 71.67]: [Basic Graphics Frame]",
+  "TextFrame [15, 15, 27, 195]: Catalog text"
+ ],
+ "cells_without_catalog_style": [
+  "Size: Spec label cell",
+  "320 x 245 x 60 mm: Spec value cell",
+  "Material: Spec label cell",
+  "Recycled ABS: Spec value cell",
+  "Color: Spec label cell",
+  "Graphite: Spec value cell",
+  "Pack: Spec label cell",
+  "1 tray: Spec value cell",
+  "Size: Spec label cell",
+  "560 x 240 x 130 mm: Spec value cell",
+  "Material: Spec label cell",
+  "Birch plywood: Spec value cell",
+  "Load: Spec label cell",
+  "15 kg: Spec value cell",
+  "Pack: Spec label cell",
+  "1 stand: Spec value cell",
+  "Size: Spec label cell",
+  "155 x 65 x 80 mm: Spec value cell",
+  "Weight: Spec label cell",
+  "900 g: Spec value cell",
+  "Tape width: Spec label cell",
+  "Up to 19 mm: Spec value cell",
+  "Pack: Spec label cell",
+  "1 dispenser, 1 roll: Spec value cell",
+  "Size: Spec label cell",
+  "800 x 300 mm: Spec value cell",
+  "Material: Spec label cell",
+  "Wool felt, cork: Spec value cell",
+  "Thickness: Spec label cell",
+  "4 mm: Spec value cell",
+  "Pack: Spec label cell",
+  "1 mat: Spec value cell",
+  "Arm: Spec label cell",
+  "2 x 350 mm: Spec value cell",
+  "Light: Spec label cell",
+  "4000 K, 600 lm: Spec value cell",
+  "Power: Spec label cell",
+  "USB-C, 10 W: Spec value cell",
+  "Pack: Spec label cell",
+  "1 lamp, 1 cable: Spec value cell",
+  "Length: Spec label cell",
+  "400 mm: Spec value cell",
+  "Clips: Spec label cell",
+  "6: Spec value cell",
+  "Material: Spec label cell",
+  "Steel, silicone: Spec value cell",
+  "Pack: Spec label cell",
+  "1 bar: Spec value cell"
+ ],
+ "tables_without_catalog_style": [
+  "Specifications",
+  "Specifications",
+  "Specifications",
+  "Specifications",
+  "Specifications",
+  "Specifications"
+ ],
+ "tables": 6,
+ "table_heights_mm": [
+  23.8
+ ],
+ "by_hand_text": [],
+ "by_hand_frames": [
+  "Rectangle [203, 15, 281, 71.67]: ['strokeWeight: 0 (style: 1)', 'strokeColor: None (style: Black)']",
+  "Rectangle [119, 15, 197, 71.67]: ['strokeWeight: 0 (style: 1)', 'strokeColor: None (style: Black)']",
+  "Rectangle [35, 15, 113, 71.67]: ['strokeWeight: 0 (style: 1)', 'fillColor: Light panel (style: None)', 'strokeColor: None (style: Black)']",
+  "Rectangle [203, 15, 281, 71.67]: ['strokeWeight: 0 (style: 1)', 'strokeColor: None (style: Black)']",
+  "Rectangle [119, 15, 197, 71.67]: ['strokeWeight: 0 (style: 1)', 'strokeColor: None (style: Black)']",
+  "Rectangle [35, 15, 113, 71.67]: ['strokeWeight: 0 (style: 1)', 'strokeColor: None (style: Black)']"
+ ],
+ "by_hand_cells": [],
+ "added_definitions": [
+  "paragraph: Spread title",
+  "paragraph: Product name",
+  "paragraph: Product code",
+  "paragraph: Description",
+  "paragraph: Price",
+  "paragraph: Spec value",
+  "paragraph: Spec label",
+  "paragraph: Table anchor",
+  "paragraph: Page number",
+  "character: Emphasis",
+  "character: Former price",
+  "object: Catalog text",
+  "table: Specifications",
+  "cell: Spec label cell",
+  "cell: Spec value cell",
+  "swatch: Teal",
+  "swatch: Dark ink",
+  "swatch: Grey",
+  "swatch: Light panel"
+ ],
+ "changed_definitions": [],
+ "products_off_position": [],
+ "typed_spacing": [],
+ "empty_paragraphs": 0,
+ "emphasis": [
+  {
+   "code": "DE-101",
+   "bold": true,
+   "by_style": true
+  },
+  {
+   "code": "DE-102",
+   "bold": true,
+   "by_style": true
+  },
+  {
+   "code": "DE-103",
+   "bold": true,
+   "by_style": true
+  },
+  {
+   "code": "DE-104",
+   "bold": true,
+   "by_style": true
+  },
+  {
+   "code": "DE-105",
+   "bold": true,
+   "by_style": true
+  },
+  {
+   "code": "DE-106",
+   "bold": true,
+   "by_style": true
+  }
+ ],
+ "labels_added": [],
+ "price_styles": [
+  "Price"
+ ],
+ "price_change": {
+  "style_found": true,
+  "regular_prices_followed": 5,
+  "of": 6,
+  "other_text_changed": []
+ },
+ "german": {
+  "replaced": 49,
+  "missing": [],
+  "new_overset": [
+   "Klebebandabroller mit Gewicht\rDE-103\rEin"
+  ],
+  "new_overset_cells": [],
+  "emphasis": [
+   {
+    "text": "ausgesparten Vorderkante",
+    "before": "Regular",
+    "inside": "Bold",
+    "inside_end": "Bold",
+    "after": "Regular"
+   },
+   {
+    "text": "rückseitige Kabelkanal",
+    "before": "Regular",
+    "inside": "Bold",
+    "inside_end": "Bold",
+    "after": "Regular"
+   },
+   {
+    "text": "mit Sand gefüllte Sockel",
+    "before": "Regular",
+    "inside": "Bold",
+    "inside_end": "Bold",
+    "after": "Regular"
+   },
+   {
+    "text": "Korkunterseite",
+    "before": "Regular",
+    "inside": "Bold",
+    "inside_end": "Bold",
+    "after": "Regular"
+   },
+   {
+    "text": "gepolsterte Klemme",
+    "before": "Regular",
+    "inside": "Bold",
+    "inside_end": "Bold",
+    "after": "Regular"
+   },
+   {
+    "text": "Klebestreifen",
+    "before": "Regular",
+    "inside": "Bold",
+    "inside_end": "Bold",
+    "after": "Regular"
+   }
+  ]
+ }
+}

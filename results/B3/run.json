@@ -1,0 +1,11 @@
+{
+ "condition": "B",
+ "data": "test",
+ "model": "claude-sonnet-5-5",
+ "ended": "finished",
+ "seconds": 56,
+ "cost_usd": 0.178377,
+ "turns": 9,
+ "max_calls": 40,
+ "indesign": "22.0.0.104"
+}

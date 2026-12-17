@@ -1,0 +1,156 @@
+{
+ "title": "Desk Essentials",
+ "products": [
+  {
+   "code": "DE-101",
+   "name": "Ridge Letter Tray",
+   "description": "A tray for A4 paper with a ribbed floor. The **cut-out front edge** lets you lift a single sheet.",
+   "price": "$22.00",
+   "specs": [
+    [
+     "Size",
+     "320 x 245 x 60 mm"
+    ],
+    [
+     "Material",
+     "Recycled ABS"
+    ],
+    [
+     "Color",
+     "Graphite"
+    ],
+    [
+     "Pack",
+     "1 tray"
+    ]
+   ],
+   "image": "DE-101.png"
+  },
+  {
+   "code": "DE-102",
+   "name": "Adjustable Two-Level Monitor Stand with Keyboard Shelf and Cable Channel",
+   "description": "A stand that raises the screen and clears the desk below it. The **rear cable channel** takes up to four cables.",
+   "price": "$64.00",
+   "specs": [
+    [
+     "Size",
+     "560 x 240 x 130 mm"
+    ],
+    [
+     "Material",
+     "Birch plywood"
+    ],
+    [
+     "Load",
+     "15 kg"
+    ],
+    [
+     "Pack",
+     "1 stand"
+    ]
+   ],
+   "image": "DE-102.png"
+  },
+  {
+   "code": "DE-103",
+   "name": "Weighted Tape Dispenser",
+   "description": "A dispenser that stays on the desk when you pull the tape with one hand. The **sand-filled base** weighs 900 grams and sits on four rubber feet. The blade is set back behind a lip, so fingers do not touch it when you reach for the tape. The hub takes rolls with a 25 mm or a 76 mm core. To change the roll, lift the hub out, push the new roll on and drop the hub back into its slots. The body is one casting with no seams, and dust wipes off with a dry cloth. A roll of clear tape is already fitted, and the end of the tape is folded so that you can find it.",
+   "price": "$17.00",
+   "specs": [
+    [
+     "Size",
+     "155 x 65 x 80 mm"
+    ],
+    [
+     "Weight",
+     "900 g"
+    ],
+    [
+     "Tape width",
+     "Up to 19 mm"
+    ],
+    [
+     "Pack",
+     "1 dispenser, 1 roll"
+    ]
+   ],
+   "image": "DE-103.png"
+  },
+  {
+   "code": "DE-104",
+   "name": "Felt Desk Mat",
+   "description": "A mat that quiets the keyboard and warms a cold desk. The **cork backing** holds it in place.",
+   "price": "$32.00",
+   "specs": [
+    [
+     "Size",
+     "800 x 300 mm"
+    ],
+    [
+     "Material",
+     "Wool felt, cork"
+    ],
+    [
+     "Thickness",
+     "4 mm"
+    ],
+    [
+     "Pack",
+     "1 mat"
+    ]
+   ],
+   "image": null
+  },
+  {
+   "code": "DE-105",
+   "name": "Clamp Desk Lamp",
+   "description": "A lamp that leaves the desk free. The **padded clamp** fits tops from 10 to 50 mm thick.",
+   "price": "$58.00",
+   "specs": [
+    [
+     "Arm",
+     "2 x 350 mm"
+    ],
+    [
+     "Light",
+     "4000 K, 600 lm"
+    ],
+    [
+     "Power",
+     "USB-C, 10 W"
+    ],
+    [
+     "Pack",
+     "1 lamp, 1 cable"
+    ]
+   ],
+   "sale_price": "$44.00",
+   "image": "DE-105.png"
+  },
+  {
+   "code": "DE-106",
+   "name": "Magnetic Clip Bar",
+   "description": "A steel bar with six sliding clips. The **adhesive strip** comes off without marks on painted walls.",
+   "price": "$14.00",
+   "specs": [
+    [
+     "Length",
+     "400 mm"
+    ],
+    [
+     "Clips",
+     "6"
+    ],
+    [
+     "Material",
+     "Steel, silicone"
+    ],
+    [
+     "Pack",
+     "1 bar"
+    ]
+   ],
+   "image": "DE-106.png"
+  }
+ ]
+}

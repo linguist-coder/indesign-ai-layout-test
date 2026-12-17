@@ -1,0 +1,150 @@
+{
+ "title": "Alles für den Schreibtisch",
+ "products": [
+  {
+   "code": "DE-101",
+   "name": "Briefablage Ridge",
+   "description": "Eine Ablage für A4-Papier mit geripptem Boden. Dank der **ausgesparten Vorderkante** lässt sich ein einzelnes Blatt herausnehmen.",
+   "price": "22,00 $",
+   "specs": [
+    [
+     "Maße",
+     "320 x 245 x 60 mm"
+    ],
+    [
+     "Material",
+     "Recyceltes ABS"
+    ],
+    [
+     "Farbe",
+     "Graphit"
+    ],
+    [
+     "Lieferumfang",
+     "1 Ablage"
+    ]
+   ]
+  },
+  {
+   "code": "DE-102",
+   "name": "Verstellbarer Monitorständer mit zwei Ebenen, Tastaturablage und Kabelkanal",
+   "description": "Ein Ständer, der den Bildschirm erhöht und darunter Platz auf dem Schreibtisch schafft. Der **rückseitige Kabelkanal** nimmt bis zu vier Kabel auf.",
+   "price": "64,00 $",
+   "specs": [
+    [
+     "Maße",
+     "560 x 240 x 130 mm"
+    ],
+    [
+     "Material",
+     "Birkensperrholz"
+    ],
+    [
+     "Tragkraft",
+     "15 kg"
+    ],
+    [
+     "Lieferumfang",
+     "1 Ständer"
+    ]
+   ]
+  },
+  {
+   "code": "DE-103",
+   "name": "Klebebandabroller mit Gewicht",
+   "description": "Ein Abroller, der auf dem Schreibtisch stehen bleibt, wenn Sie das Klebeband mit einer Hand abziehen. Der **mit Sand gefüllte Sockel** wiegt 900 Gramm und steht auf vier Gummifüßen. Die Klinge sitzt zurückversetzt hinter einer Kante, sodass die Finger sie beim Griff nach dem Band nicht berühren. Die Nabe passt für Rollen mit einem Kern von 25 mm oder 76 mm. Zum Wechseln der Rolle heben Sie die Nabe heraus, schieben die neue Rolle auf und setzen die Nabe wieder in die Führungen ein. Das Gehäuse ist aus einem Stück ohne Fugen gegossen, und Staub lässt sich mit einem trockenen Tuch abwischen. Eine Rolle transparentes Klebeband ist bereits eingesetzt, und das Bandende ist umgefaltet, damit Sie es leicht finden.",
+   "price": "17,00 $",
+   "specs": [
+    [
+     "Maße",
+     "155 x 65 x 80 mm"
+    ],
+    [
+     "Gewicht",
+     "900 g"
+    ],
+    [
+     "Bandbreite",
+     "Bis 19 mm"
+    ],
+    [
+     "Lieferumfang",
+     "1 Abroller, 1 Rolle"
+    ]
+   ]
+  },
+  {
+   "code": "DE-104",
+   "name": "Schreibtischunterlage aus Filz",
+   "description": "Eine Unterlage, die das Tippgeräusch dämpft und einen kalten Schreibtisch wärmer macht. Die **Korkunterseite** hält sie an ihrem Platz.",
+   "price": "32,00 $",
+   "specs": [
+    [
+     "Maße",
+     "800 x 300 mm"
+    ],
+    [
+     "Material",
+     "Wollfilz, Kork"
+    ],
+    [
+     "Dicke",
+     "4 mm"
+    ],
+    [
+     "Lieferumfang",
+     "1 Unterlage"
+    ]
+   ]
+  },
+  {
+   "code": "DE-105",
+   "name": "Schreibtischleuchte mit Klemme",
+   "description": "Eine Leuchte, die den Schreibtisch frei lässt. Die **gepolsterte Klemme** passt an Tischplatten mit 10 bis 50 mm Dicke.",
+   "price": "58,00 $",
+   "specs": [
+    [
+     "Arm",
+     "2 x 350 mm"
+    ],
+    [
+     "Licht",
+     "4000 K, 600 lm"
+    ],
+    [
+     "Strom",
+     "USB-C, 10 W"
+    ],
+    [
+     "Lieferumfang",
+     "1 Leuchte, 1 Kabel"
+    ]
+   ],
+   "sale_price": "44,00 $"
+  },
+  {
+   "code": "DE-106",
+   "name": "Magnetische Klemmleiste",
+   "description": "Eine Stahlleiste mit sechs verschiebbaren Klemmen. Der **Klebestreifen** lässt sich von gestrichenen Wänden entfernen, ohne Spuren zu hinterlassen.",
+   "price": "14,00 $",
+   "specs": [
+    [
+     "Länge",
+     "400 mm"
+    ],
+    [
+     "Klemmen",
+     "6"
+    ],
+    [
+     "Material",
+     "Stahl, Silikon"
+    ],
+    [
+     "Lieferumfang",
+     "1 Leiste"
+    ]
+   ]
+  }
+ ]
+}
